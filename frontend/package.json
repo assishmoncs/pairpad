@@ -30,7 +30,8 @@
     "socket.io-client": "^4.8.4"
   },
   "overrides": {
-    "dompurify": "^3.4.17"
+    "dompurify": "^3.4.17",
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

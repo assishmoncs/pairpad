@@ -12,6 +12,9 @@ updates:
         patterns: [react, react-dom]
       vitest:
         patterns: [vitest, '@vitest/*']
+    ignore:
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
     schedule:
       interval: weekly
     open-pull-requests-limit: 5

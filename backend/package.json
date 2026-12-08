@@ -22,23 +22,23 @@
   },
   "dependencies": {
     "@socket.io/redis-adapter": "^8.3.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.5",
     "helmet": "^8.3.0",
-    "ioredis": "^6.1.0",
+    "ioredis": "^6.1.1",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^9.13.1",
+    "mongoose": "^9.13.2",
     "socket.io": "^4.8.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "nodemon": "^3.1.4",
     "supertest": "^7.3.2"

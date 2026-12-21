@@ -31,7 +31,7 @@
     "helmet": "^9.0.0",
     "ioredis": "^6.1.1",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^9.13.4",
+    "mongoose": "^9.13.6",
     "socket.io": "^4.8.4"
   },
   "devDependencies": {
